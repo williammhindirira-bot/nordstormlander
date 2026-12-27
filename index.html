@@ -1,0 +1,785 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <title>Get your $500 NordStrom Coupon</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@700;800&amp;display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-color: #f4f5f7;
+      --card-bg: #ffffff;
+      --primary-blue: #0066e6;
+      --primary-blue-hover: #0052b8;
+      --text-dark: #111827;
+      --text-muted: #5b6b82;
+      --border-light: #e5e7eb;
+      --green-verified-bg: #e6f7ed;
+      --green-verified-text: #15803d;
+      --green-dot: #16a34a;
+      --star-yellow: #f59e0b;
+      --font-serif: 'Playfair Display', Georgia, serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+      background-color: var(--bg-color);
+      font-family: var(--font-sans);
+      color: var(--text-dark);
+      line-height: 1.5;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    /* Mobile container wrapper */
+    .app-container {
+      width: 100%;
+      max-width: 480px;
+      background-color: var(--bg-color);
+      padding: 16px 14px 100px 14px;
+      position: relative;
+    }
+
+    /* --- TOP LIVE NOTIFICATION & COUNTER --- */
+    .live-card {
+      background: var(--card-bg);
+      border-radius: 14px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+      margin-bottom: 12px;
+    }
+
+    .live-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .avatar-circle {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: var(--primary-blue);
+      color: white;
+      font-weight: 700;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .live-info { min-width: 0; }
+
+    .live-info h4 {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-dark);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .live-info p {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .live-time {
+      font-size: 12px;
+      color: #6b7280;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .online-pill {
+      background: var(--card-bg);
+      border-radius: 999px;
+      padding: 6px 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      width: fit-content;
+      margin: 0 auto 16px auto;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+      font-size: 13px;
+      font-weight: 600;
+      color: #374151;
+    }
+
+    .online-dot {
+      width: 9px;
+      height: 9px;
+      background-color: var(--green-dot);
+      border-radius: 50%;
+    }
+
+    /* --- HERO ICON --- */
+    .gift-icon-wrapper {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background-color: var(--primary-blue);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 18px auto;
+      box-shadow: 0 6px 20px rgba(0, 102, 230, 0.35);
+    }
+
+    .gift-icon-wrapper svg {
+      width: 28px;
+      height: 28px;
+      stroke: white;
+    }
+
+    /* --- MAIN HERO CARD --- */
+    .main-card {
+      background: var(--card-bg);
+      border-radius: 20px;
+      padding: 24px 18px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+      margin-bottom: 24px;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: 29px;
+      font-weight: 700;
+      text-align: center;
+      line-height: 1.2;
+      margin-bottom: 18px;
+      color: #000;
+    }
+
+    .hero-title .highlight {
+      color: var(--primary-blue);
+      font-style: italic;
+      font-size: 34px;
+      margin-right: 4px;
+    }
+
+    .how-it-works-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+      letter-spacing: 0.03em;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    .steps-box {
+      border: 1.5px solid #e2e8f0;
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 16px;
+    }
+
+    .step-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 14px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .step-item:last-child {
+      border-bottom: none;
+    }
+
+    .step-number {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background-color: var(--primary-blue);
+      color: white;
+      font-weight: 700;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .step-content h3 {
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--text-dark);
+      line-height: 1.3;
+    }
+
+    .step-content p {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 3px;
+      line-height: 1.35;
+    }
+
+    .disclaimer {
+      font-size: 12px;
+      color: var(--text-muted);
+      text-align: center;
+      line-height: 1.4;
+      padding: 0 6px;
+    }
+
+    /* --- TESTIMONIALS SLIDER SECTION --- */
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: 28px;
+      font-weight: 700;
+      text-align: center;
+      color: #000;
+      margin-bottom: 18px;
+      line-height: 1.15;
+    }
+
+    .slider-wrapper {
+      position: relative;
+      margin-bottom: 24px;
+      padding: 0 2px;
+    }
+
+    .slider-viewport {
+      overflow: hidden;
+      border-radius: 18px;
+      padding: 4px 2px 10px 2px;
+    }
+
+    .slider-track {
+      display: flex;
+      transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+      will-change: transform;
+    }
+
+    .testimonial-slide {
+      min-width: 100%;
+      padding: 0 4px;
+    }
+
+    .testimonial-card {
+      background: var(--card-bg);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+    }
+
+    .testimonial-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .testimonial-user {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .testimonial-user .avatar-circle {
+      width: 42px;
+      height: 42px;
+      font-size: 16px;
+    }
+
+    .user-details h4 {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .stars {
+      color: var(--star-yellow);
+      font-size: 15px;
+      letter-spacing: 1px;
+      margin-top: 2px;
+      line-height: 1;
+    }
+
+    .verified-badge {
+      background-color: var(--green-verified-bg);
+      color: var(--green-verified-text);
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+
+    .testimonial-text {
+      font-size: 14.5px;
+      color: #1f2937;
+      line-height: 1.5;
+    }
+
+    /* Slider Controls */
+    .slider-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.95);
+      border: 1px solid #e5e7eb;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 10;
+      color: var(--text-dark);
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 1;
+      transition: background 0.2s, transform 0.15s;
+    }
+
+    .slider-arrow:hover {
+      background: #ffffff;
+      color: var(--primary-blue);
+    }
+
+    .slider-arrow:active {
+      transform: translateY(-50%) scale(0.92);
+    }
+
+    .slider-arrow.prev { left: -6px; }
+    .slider-arrow.next { right: -6px; }
+
+    .slider-dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 6px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: #cbd5e1;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      border: none;
+      padding: 0;
+    }
+
+    .dot.active {
+      width: 22px;
+      border-radius: 999px;
+      background-color: var(--primary-blue);
+    }
+
+    /* --- FAQ SECTION --- */
+    .faq-card {
+      background: var(--card-bg);
+      border-radius: 20px;
+      padding: 6px 18px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+      margin-bottom: 24px;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border-light);
+      padding: 16px 0;
+    }
+
+    .faq-item:last-child {
+      border-bottom: none;
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-align: left;
+      cursor: pointer;
+      font-family: var(--font-sans);
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--text-dark);
+      gap: 12px;
+    }
+
+    .faq-icon {
+      color: var(--primary-blue);
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1;
+      transition: transform 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.25s ease, margin-top 0.25s ease;
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 220px;
+      margin-top: 10px;
+    }
+
+    /* --- STICKY CTA BUTTON --- */
+    .sticky-cta-container {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 10px 14px 16px 14px;
+      background: linear-gradient(to top, rgba(244, 245, 247, 0.98) 75%, rgba(244, 245, 247, 0));
+      display: flex;
+      justify-content: center;
+      z-index: 100;
+    }
+
+    .cta-button {
+      width: 100%;
+      max-width: 452px;
+      background-color: var(--primary-blue);
+      color: white;
+      border: none;
+      border-radius: 999px;
+      padding: 16px 24px;
+      font-family: var(--font-sans);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(0, 102, 230, 0.35);
+      transition: background-color 0.2s, transform 0.1s;
+      text-decoration: none;
+      display: inline-block;
+      text-align: center;
+    }
+
+    .cta-button:hover { background-color: var(--primary-blue-hover); }
+    .cta-button:active { transform: scale(0.99); }
+
+    @media (max-width: 360px) {
+      .hero-title { font-size: 25px; }
+      .hero-title .highlight { font-size: 29px; }
+      .section-title { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="app-container">
+
+    <!-- 1. Live Claim Notification -->
+    <div class="live-card">
+      <div class="live-left">
+        <div class="avatar-circle">G</div>
+        <div class="live-info">
+          <h4>Garrett H. · Albuquerque, NM</h4>
+          <p>Just claimed a <strong>$500</strong> coupon!</p>
+        </div>
+      </div>
+      <span class="live-time">2 mins ago</span>
+    </div>
+
+    <!-- 2. Online Counter Pill -->
+    <div class="online-pill">
+      <span class="online-dot"></span>
+      <span>2,081 online now</span>
+    </div>
+
+    <!-- 3. Gift Icon -->
+    <div class="gift-icon-wrapper" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="8" width="18" height="4" rx="1"></rect>
+        <path d="M12 8v13"></path>
+        <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"></path>
+        <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"></path>
+      </svg>
+    </div>
+
+    <!-- 4. Main Hero Card -->
+    <div class="main-card">
+      <h1 class="hero-title">
+        Get your <span class="highlight">$500</span><br>
+        NordStrom Coupon
+      </h1>
+
+      <div class="how-it-works-label">HOW IT WORKS</div>
+
+      <div class="steps-box">
+        <div class="step-item">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h3>Click the "Get Started" button</h3>
+          </div>
+        </div>
+
+        <div class="step-item">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h3>Enter your email and basic info</h3>
+          </div>
+        </div>
+
+        <div class="step-item">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h3>Complete 4 to 5 Deals (Must)</h3>
+            <p>Deals are quick tasks like testing an app or game, answering a survey, or filling out a form.</p>
+          </div>
+        </div>
+
+        <div class="step-item">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <h3>Claim your $500 Coupon</h3>
+          </div>
+        </div>
+      </div>
+
+      <p class="disclaimer">
+        By clicking "Get Started", you agree to complete the required steps to receive your coupon.
+      </p>
+    </div>
+
+    <!-- 5. Testimonials Slider Section -->
+    <h2 class="section-title">What people are saying</h2>
+
+    <div class="slider-wrapper" id="testimonialSlider">
+      <button class="slider-arrow prev" onclick="moveSlide(-1)" aria-label="Previous testimonial">‹</button>
+      <button class="slider-arrow next" onclick="moveSlide(1)" aria-label="Next testimonial">›</button>
+
+      <div class="slider-viewport">
+        <div class="slider-track" id="sliderTrack">
+
+          <!-- Person 1 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-header">
+                <div class="testimonial-user">
+                  <div class="avatar-circle">J</div>
+                  <div class="user-details">
+                    <h4>Jessica M.</h4>
+                    <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                  </div>
+                </div>
+                <span class="verified-badge">Verified</span>
+              </div>
+              <p class="testimonial-text">
+                "Took me less than 20 minutes total and my coupon showed up the next day. Wasn't sure at first but it actually worked! This website is super easy to use."
+              </p>
+            </div>
+          </div>
+
+          <!-- Person 2 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-header">
+                <div class="testimonial-user">
+                  <div class="avatar-circle">R</div>
+                  <div class="user-details">
+                    <h4>Rachel T.</h4>
+                    <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                  </div>
+                </div>
+                <span class="verified-badge">Verified</span>
+              </div>
+              <p class="testimonial-text">
+                "Easy steps to follow from anywhere and a super generous reward. The instructions are crystal clear and I got my coupon delivered within 24 hours. Highly recommend!"
+              </p>
+            </div>
+          </div>
+
+          <!-- Person 3 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-header">
+                <div class="testimonial-user">
+                  <div class="avatar-circle">M</div>
+                  <div class="user-details">
+                    <h4>Michael K.</h4>
+                    <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                  </div>
+                </div>
+                <span class="verified-badge">Verified</span>
+              </div>
+              <p class="testimonial-text">
+                "I was skeptical at first, but completing the quick partner deals only took a few minutes. Fantastic platform and real results. Definitely worth checking out."
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Pagination Dots -->
+      <div class="slider-dots" id="sliderDots">
+        <button class="dot active" onclick="goToSlide(0)" aria-label="Slide 1"></button>
+        <button class="dot" onclick="goToSlide(1)" aria-label="Slide 2"></button>
+        <button class="dot" onclick="goToSlide(2)" aria-label="Slide 3"></button>
+      </div>
+    </div>
+
+    <!-- 6. FAQ Section -->
+    <h2 class="section-title">Frequently Asked<br>Questions</h2>
+
+    <div class="faq-card">
+      <!-- FAQ 1 -->
+      <div class="faq-item active">
+        <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="true">
+          <span>What are sponsored deals?</span>
+          <span class="faq-icon" aria-hidden="true">−</span>
+        </button>
+        <div class="faq-answer">
+          Sponsored deals are short offers from our partners. They may include free trials, surveys, or sign-ups. No purchase is required for most deals.
+        </div>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="faq-item active">
+        <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="true">
+          <span>How many deals do I have to complete?</span>
+          <span class="faq-icon" aria-hidden="true">−</span>
+        </button>
+        <div class="faq-answer">
+          You need to complete 4–5 sponsored deals to qualify for the $500 coupon.
+        </div>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="faq-item active">
+        <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="true">
+          <span>How long do the deals take?</span>
+          <span class="faq-icon" aria-hidden="true">−</span>
+        </button>
+        <div class="faq-answer">
+          Most deals take just 2–5 minutes each. You can complete all of them in one sitting.
+        </div>
+      </div>
+
+      <!-- FAQ 4 -->
+      <div class="faq-item active">
+        <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="true">
+          <span>When will I receive my coupon?</span>
+          <span class="faq-icon" aria-hidden="true">−</span>
+        </button>
+        <div class="faq-answer">
+          Your coupon is typically delivered within 24 hours after your deals are verified.
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- 7. Sticky Bottom CTA -->
+  <div class="sticky-cta-container">
+    <a href="https://giftclick.org/aff_c?offer_id=1325&amp;aff_id=208131" class="cta-button" target="_blank" rel="noopener noreferrer">GET STARTED</a>
+  </div>
+
+  <script>
+    // --- FAQ ACCORDION ---
+    function toggleFaq(button) {
+      const item = button.parentElement;
+      const icon = button.querySelector('.faq-icon');
+
+      if (item.classList.contains('active')) {
+        item.classList.remove('active');
+        button.setAttribute('aria-expanded', 'false');
+        icon.textContent = '+';
+      } else {
+        item.classList.add('active');
+        button.setAttribute('aria-expanded', 'true');
+        icon.textContent = '\u2212'; // minus sign
+      }
+    }
+
+    // --- TESTIMONIAL SLIDER ---
+    let currentSlide = 0;
+    const totalSlides = 3;
+    const track = document.getElementById('sliderTrack');
+    const dots = document.querySelectorAll('#sliderDots .dot');
+    let autoPlayInterval;
+
+    function updateSlider() {
+      track.style.transform = 'translateX(-' + (currentSlide * 100) + '%)';
+      dots.forEach((dot, index) => {
+        dot.classList.toggle('active', index === currentSlide);
+      });
+    }
+
+    function moveSlide(direction) {
+      currentSlide = (currentSlide + direction + totalSlides) % totalSlides;
+      updateSlider();
+      resetAutoPlay();
+    }
+
+    function goToSlide(index) {
+      currentSlide = index;
+      updateSlider();
+      resetAutoPlay();
+    }
+
+    function startAutoPlay() {
+      autoPlayInterval = setInterval(() => {
+        currentSlide = (currentSlide + 1) % totalSlides;
+        updateSlider();
+      }, 5000); // Changes every 5 seconds
+    }
+
+    function resetAutoPlay() {
+      clearInterval(autoPlayInterval);
+      startAutoPlay();
+    }
+
+    // Touch Swipe Support for Mobile
+    let startX = 0;
+    const viewport = document.querySelector('.slider-viewport');
+
+    viewport.addEventListener('touchstart', (e) => {
+      startX = e.touches[0].clientX;
+      clearInterval(autoPlayInterval);
+    }, { passive: true });
+
+    viewport.addEventListener('touchend', (e) => {
+      const endX = e.changedTouches[0].clientX;
+      const diff = startX - endX;
+      if (Math.abs(diff) > 40) {
+        moveSlide(diff > 0 ? 1 : -1);
+      } else {
+        startAutoPlay();
+      }
+    }, { passive: true });
+
+    // Initialize autoplay
+    startAutoPlay();
+  </script>
+
+</body></html>
